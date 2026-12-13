@@ -4,4 +4,4 @@ Projets d'électronique personnels — schémas KiCad, cartes et montages docume
 
 | # | Projet | Appris |
 |---|--------|--------|
-| 01 | Boutons parallèle + LED | Premier projet autonome sur KiCad |
+| 001 | Boutons en parallèle + LED | Premier projet autonome sur KiCad |
