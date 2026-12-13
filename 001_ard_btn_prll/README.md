@@ -10,7 +10,7 @@
 ---
 
 ## Les schémas
-![Schéma](/001_ard_btn_prll/images/schema.png)
-![PBC](/001_ard_btn_prll/images/pbc.png)
-![Carte](/001_ard_btn_prll/images/carte.png)
-![BreadBoard](/001_ard_btn_prll/images/breadboard.jpg)
+![Schéma](./images/schema.png)
+![PBC](./images/pbc.png)
+![Carte](./images/carte.png)
+![BreadBoard](./images/breadboard.jpg)
