@@ -1,2 +1,7 @@
-# portfolio-electronique
-« Projets d'électronique et de cartes industrielles — apprentissage documenté, schémas KiCad, cartes fabriquées »
+# Portfolio électronique
+
+Projets d'électronique personnels — schémas KiCad, cartes et montages documentés.
+
+| # | Projet | Appris |
+|---|--------|--------|
+| 01 | Boutons parallèle + LED | Premier projet autonome sur KiCad |
