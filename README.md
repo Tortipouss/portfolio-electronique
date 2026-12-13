@@ -2,6 +2,7 @@
 
 Projets d'électronique personnels — schémas KiCad, cartes et montages documentés.
 
-| # | Projet | Appris |
-|---|--------|--------|
-| 001 | Boutons en parallèle + LED | Premier projet autonome sur KiCad |
+| # | Projet | Appris | Date |
+|---|--------|--------|------|
+| 002 | Programmation de LEDs et contrôle avec un bouton | Code Arduino et schéma avec plus de pistes | 2026/12
+| 001 | Boutons en parallèle + LED | Premier projet autonome sur KiCad | 2026/12
