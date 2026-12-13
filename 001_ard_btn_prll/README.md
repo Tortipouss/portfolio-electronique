@@ -11,6 +11,6 @@
 
 ## Les schémas
 ![Schéma](./images/schema.png)
-![PBC](./images/pbc.png)
+![PBC](./images/pcb.png)
 ![Carte](./images/carte.png)
 ![BreadBoard](./images/breadboard.jpg)
