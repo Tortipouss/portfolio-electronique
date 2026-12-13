@@ -1,4 +1,4 @@
-# 001 Arduino LEDs et bouton.
+# 002 Arduino LEDs et bouton.
 
 **Contrôle le comportement de 3 LEDs à l'aide d'un boutton **
 
