@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "my_library_pcb") (type "KiCad") (uri "C:/Users/Anon/Documents/GitHub/portfolio-electronique/my_library_pcb.pretty") (options "") (descr ""))
+)
