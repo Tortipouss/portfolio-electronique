@@ -1,6 +1,6 @@
 # 004 Prod, transformateur 230VAC vers 5VDC.
 
-**Transformateur 230 -> 5**
+**Transformateur 230VAC -> 5VDC**
 
 - **Date** : 17 décembre 2026
 - **Durée de réalisation** : 4 heures
