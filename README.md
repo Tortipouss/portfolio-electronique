@@ -29,7 +29,7 @@ Du plus récent au plus ancien. Chaque numéro renvoie au dossier du projet.\
 ## Bibliothèque partagée
 
 - `my_library.kicad_sym` — symboles créés pour les projets
-- `my_library_pcb.pretty/` — empreintes PCB, dont celles réalisées pour le projet 004
+- `my_library_pcb.pretty/` — empreintes PCB
 
 ## Outils
 
@@ -39,7 +39,3 @@ KiCad (schéma, empreintes, routage, rendu 3D) · Arduino IDE 2
 
 - Serveurs IT
 - D'autres modèles de cartes Arduino
-
-## Licence
-
-[MIT](LICENSE)
