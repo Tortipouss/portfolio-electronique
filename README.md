@@ -1,7 +1,6 @@
 # Portfolio électronique
 
-Cartes électroniques conçues avec KiCad — du premier montage Arduino à la
-carte utilisée en production à l'usine.
+Cartes électroniques conçues avec KiCad.
 
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
