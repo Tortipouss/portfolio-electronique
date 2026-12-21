@@ -35,7 +35,7 @@ reste allumée ; bouton appuyé, deux LEDs rouges clignotent en alternance.
 ## À retenir
 
 - Lecture d'un bouton avec `digitalRead()` et gestion de l'état de l'entrée
-- Séparation deux comportements avec `if / else`
+- Séparation de deux comportements avec `if / else`
 - Temporisation avec `delay()` — bloque la boucle, donc la réaction au bouton n'est vérifiée qu'une fois par cycle
 
 ---

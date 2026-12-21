@@ -4,9 +4,7 @@ Carte d'alimentation utilisée en production à l'usine, reconstituée par
 ingénierie inverse à partir de la carte existante.
 
 > ⚠️ **Sécurité** — le côté primaire est alimenté en 230 V AC. Ne jamais
-> manipuler, tester ou modifier la carte sous tension. La mesure et la
-> manipulation se font hors tension, et le montage ne se fait pas sur
-> breadboard.
+> manipuler, tester ou modifier la carte sous tension.
 
 | | |
 |:--|:--|
@@ -14,15 +12,13 @@ ingénierie inverse à partir de la carte existante.
 | **Durée** | 4 h |
 | **Statut** | Terminé — en production |
 | **Type** | Carte de production |
-| **Matériel** | Transformateur abaisseur, redresseur, condensateurs polarisés, régulateur 5 V, filtre, résistances, diodes |
+| **Matériel** | Transformateur abaisseur, redresseur, condensateurs polarisés, régulateur 5 V, résistances, diodes |
 | **Compétences** | Reverse engineering, création d'empreintes PCB, routage secteur |
 
 ## Contexte
 
 Carte conçue pour l'usine et utilisée en production. Le schéma d'origine
 n'était pas disponible : il a été reconstitué à partir de la carte physique.
-La fiche est plus dense que les projets d'apprentissage du dépôt — davantage
-de composants, un schéma secteur, et des empreintes créées sur mesure.
 
 ## Fonctionnement
 
@@ -49,7 +45,7 @@ de composants, un schéma secteur, et des empreintes créées sur mesure.
 ## Fichiers
 
 - [`kicad/`](./kicad/) — sources KiCad (projet, schéma, PCB)
-- [`my_library_pcb.pretty/`](../my_library_pcb.pretty/) — empreintes créées, dont celles du projet
+- [`my_library_pcb.pretty/`](../my_library_pcb.pretty/)
 
 ## À retenir
 

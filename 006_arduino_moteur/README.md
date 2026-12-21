@@ -14,7 +14,7 @@ envoyé à un servomoteur ; la valeur est affichée en direct sur le moniteur s�
 ## Fonctionnement
 
 - Potentiomètre branché sur `A0`, lu avec `analogRead()` (0–1023)
-- Valeur convertie en angle par `map(potVal, 0, 1023, 0, 180)`
+- Valeur convertie en angle par `map(potVal, 0, 1023, 0, 179)`
 - Servomoteur piloté sur la broche `D9` avec la bibliothèque `Servo`
 - Valeur et angle envoyés sur le moniteur série à 9600 bauds
 

@@ -7,7 +7,7 @@ affichées en direct sur le moniteur série.
 | | |
 |:--|:--|
 | **Date** | 2026-12-19 |
-| **Durée** | 2 h|
+| **Durée** | 2 h |
 | **Statut** | Terminé |
 | **Matériel** | Arduino Uno Rev3, breadboard, 3 phototransistors, LED RGB, 3x résistance 220Ω, 3x résistance 10kΩ, jumpers — *starter kit Arduino Uno Rev3* |
 | **Compétences** | Phototransistors, moniteur série, PWM |

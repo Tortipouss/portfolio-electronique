@@ -9,7 +9,7 @@ et 26 °C.
 | **Date** | 2026-12-14 |
 | **Durée** | 2 h |
 | **Statut** | Terminé |
-| **Matériel** | Arduino Uno Rev3, breadboard, capteur de température (à confirmer : TMP36 ?), 3 LEDs, 3 résistances, jumpers — *starter kit Arduino Uno Rev3* |
+| **Matériel** | Arduino Uno Rev3, breadboard, capteur de température TMP36, 3 LEDs, 3 résistances, jumpers — *starter kit Arduino Uno Rev3* |
 | **Compétences** | Moniteur série, conversion analogique, seuils logiques |
 
 ## Fonctionnement
