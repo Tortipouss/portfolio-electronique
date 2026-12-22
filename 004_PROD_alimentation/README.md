@@ -6,7 +6,7 @@ ingénierie inverse à partir de la carte existante.
 | | |
 |:--|:--|
 | **Date** | 2026-12-17 |
-| **Durée** | 5 h |
+| **Durée** | 7 h |
 | **Statut** | Terminé — en production |
 | **Type** | Carte de production |
 | **Matériel** | Transformateur abaisseur, redresseur, condensateurs polarisés, régulateur 5 V, résistances, diodes |
