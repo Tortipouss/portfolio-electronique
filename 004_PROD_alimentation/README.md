@@ -3,9 +3,6 @@
 Carte d'alimentation utilisée en production à l'usine, reconstituée par
 ingénierie inverse à partir de la carte existante.
 
-> ⚠️ **Sécurité** — le côté primaire est alimenté en 230 V AC. Ne jamais
-> manipuler, tester ou modifier la carte sous tension.
-
 | | |
 |:--|:--|
 | **Date** | 2026-12-17 |
