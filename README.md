@@ -13,8 +13,8 @@ Du plus récent au plus ancien. Chaque numéro renvoie au dossier du projet.\
 
 | # | Projet | Type | Compétences | Durée | Date |
 |:--|:-------|:-----|:------------|------:|:-----|
-|[008](008_piezo_boutons/) | Contrôle d'un pièzo à l'aide de boutons | Personnel | Piézo, `tone()` | 1 h | 29 déc. 2026
-| [007](007_theremine_lumineux/) | Contrôle d'un pièzo à l'aide de la lumière | Personnel | Pièzo, phototransistors | 1 h | 27 déc. 2026 |
+|[008](008_arduino_piezo_boutons/) | Contrôle d'un pièzo à l'aide de boutons | Personnel | Piézo, `tone()` | 1 h | 29 déc. 2026
+| [007](007_arduino_theremine_lumineux/) | Contrôle d'un pièzo à l'aide de la lumière | Personnel | Pièzo, phototransistors | 1 h | 27 déc. 2026 |
 | [006](006_arduino_moteur/) | Contrôle d'un servomoteur au potentiomètre | Personnel | Servomoteur, potentiomètre | 1 h 45 | 21 déc. 2026 |
 | [005](005_arduino_phototransistors_led/) | Phototransistors et LED | Personnel | Moniteur série, phototransistors | 2 h | 19 déc. 2026 |
 | [004](004_PROD_alimentation/) ⭐ | Transformateur 230 V AC → 5 V DC | **Production** | Création d'empreintes PCB, reverse engineering | 7 h | 17 déc. 2026 |
