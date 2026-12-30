@@ -7,17 +7,17 @@ Un sablier électronique : 6 LEDs s'allument l'une après l'autre à intervalle 
 | **Date** | 2026-12-30 |
 | **Durée** | 1h30 |
 | **Statut** | Terminé |
-| **Matériel** | Arduino Uno Rev3, breadboard, 6 LEDs, 1 interrupteur à bille, résistances, jumpers — *starter kit Arduino Uno Rev3* |
-| **Compétences** | `millis()` sans `delay()`, séquencement de LEDs, détection d'appui sur bouton |
+| **Matériel** | Arduino Uno Rev3, breadboard, 6 LEDs, 1 interrupteur à bille (un bouton fait aussi l'affaire), résistances, jumpers — *starter kit Arduino Uno Rev3* |
+| **Compétences** | `millis()` sans `delay()`, séquencement de LEDs, détection d'état de l'interrupteur |
 
 ## Fonctionnement
 
 - Les 6 LEDs sont câblées sur les broches `D2` à `D7` (sorties numériques), initialisées en boucle dans `setup()`
-- Le bouton est lu sur `D8` en mode `INPUT`
+- L'interrupteur est lu sur `D8` en mode `INPUT`
 - Un chrono logiciel basé sur `millis()` déclenche l'allumage d'une LED supplémentaire toutes les 600 000 ms, soit **10 minutes**
 - À chaque intervalle écoulé, `previousTime` est mémorisé et l'index de LED (`led`) est incrémenté : les LEDs s'allument donc cumulativement, de `D2` vers `D7`
 - La variable `led` peut atteindre 7 après la dernière LED ; un bloc est réservé (commenté) pour un comportement spécifique en fin de cycle (LED 6 = dernière)
-- Un changement d'état du bouton (`switchState != prevSwitchState`) éteint toutes les LEDs, remet `led = 2` et réinitialise `previousTime` : le sablier repart de zéro
+- Un changement d'état de l'interrupteur (`switchState != prevSwitchState`) éteint toutes les LEDs, remet `led = 2` et réinitialise `previousTime` : le sablier repart de zéro
 - `previousTime` et `currentTime` sont en `unsigned long` pour gérer correctement le débordement de `millis()` (~49 jours)
 
 ## Aperçus
@@ -36,8 +36,8 @@ Un sablier électronique : 6 LEDs s'allument l'une après l'autre à intervalle 
 
 ## À retenir
 
-- Séquencement temporel avec `millis()` plutôt que `delay()`, pour garder la boucle réactive (le bouton reste lu en permanence)
-- Détection d'appui par comparaison d'état (`prevSwitchState` / `switchState`) sans debounce logiciel
+- Séquencement temporel avec `millis()` plutôt que `delay()`, pour garder la boucle réactive (l'interrupteur reste lu en permanence)
+- Détection d'appui par comparaison d'état (`prevSwitchState` / `switchState`)
 - Réinitialisation propre d'une séquence et de son chrono via une condition externe
 
 ---
