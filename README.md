@@ -13,6 +13,7 @@ Du plus récent au plus ancien. Chaque numéro renvoie au dossier du projet.\
 
 | # | Projet | Type | Compétences | Durée | Date |
 |:--|:-------|:-----|:------------|------:|:-----|
+|[009](009_arduino_sablier_numerique/) | Simulation d'un sablier avec des LEDs | Personnel | interrupteur à bille, `millis()` | 1 h 30 | 30 déc. 2026
 |[008](008_arduino_piezo_boutons/) | Contrôle d'un pièzo à l'aide de boutons | Personnel | Piézo, `tone()` | 1 h | 29 déc. 2026
 | [007](007_arduino_theremine_lumineux/) | Contrôle d'un pièzo à l'aide de la lumière | Personnel | Pièzo, phototransistors | 1 h | 27 déc. 2026 |
 | [006](006_arduino_moteur/) | Contrôle d'un servomoteur au potentiomètre | Personnel | Servomoteur, potentiomètre | 1 h 45 | 21 déc. 2026 |
