@@ -5,7 +5,7 @@ Un sablier électronique : 6 LEDs s'allument l'une après l'autre à intervalle 
 | | |
 |:--|:--|
 | **Date** | 2026-12-30 |
-| **Durée** | 1h |
+| **Durée** | 1h30 |
 | **Statut** | Terminé |
 | **Matériel** | Arduino Uno Rev3, breadboard, 6 LEDs, 1 interrupteur à bille, résistances, jumpers — *starter kit Arduino Uno Rev3* |
 | **Compétences** | `millis()` sans `delay()`, séquencement de LEDs, détection d'appui sur bouton |
