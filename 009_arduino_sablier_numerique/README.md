@@ -1,4 +1,4 @@
-# 009 · Sablier digital
+# 009 · Sablier numérique
 
 Un sablier électronique : 6 LEDs s'allument l'une après l'autre à intervalle régulier, et un interrupteur à bille remet le cycle à zéro.
 
